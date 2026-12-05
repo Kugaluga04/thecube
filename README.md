@@ -27,7 +27,7 @@
 3. [Features](#-features)
 4. [How the game is put together](#-how-the-game-is-put-together)
 5. [Screenshots](#-screenshots)
-6. [Tech stack](#-tech-stack)
+6. [Tech Stack](#-tech-stack)
 7. [Run it on your computer](#-run-it-on-your-computer)
 8. [Put it on a web host](#-put-it-on-a-web-host)
 9. [What's in the project](#-whats-in-the-project)
@@ -145,7 +145,7 @@ Each scene has three parts, which is how Phaser works:
 
 ---
 
-## 🧱 Tech stack
+## 🧱 Tech Stack
 
 | Part | Technology |
 |---|---|
