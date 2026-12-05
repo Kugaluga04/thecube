@@ -11,7 +11,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-4-7952B3?logo=bootstrap&logoColor=white)
-![Team](https://img.shields.io/badge/team-DRGN%20Studio-blueviolet)
+![Team](https://img.shields.io/badge/team-DRGN%20Studios-blueviolet)
 ![Course](https://img.shields.io/badge/CCW-2021-blue)
 
 **[▶ Play The CUBE](https://YOUR-SITE/projects/ccw/thecube/)** · [How to play](#-how-to-play) · [Run it yourself](#-run-it-on-your-computer) · [Host it](#-put-it-on-a-web-host) · [Team](#-team-and-credits)
@@ -40,7 +40,7 @@
 
 ## 🎯 About the project
 
-**The CUBE** is a website with a small 2D platformer game, built in April 2021 by **DRGN Studio**, a team of three, for **CCW (Computer Coding Workshop) 2021**. It is where we put into practice everything we learned on the course: page layout and styling, JavaScript, and working as a team.
+**The CUBE** is a website with a small 2D platformer game, built in April 2021 by **DRGN Studios**, a team of three, for **CCW (Computer Coding Workshop) 2021**. It is where we put into practice everything we learned on the course: page layout and styling, JavaScript, and working as a team.
 
 The website has a home page with the game's trailer and background music, pages about the team and what we learned, and the game itself, written in **JavaScript** with the **Phaser 3** game framework.
 
@@ -258,7 +258,7 @@ To change the trailer, edit **one place**: `data-video-id` on `<section id="game
 
 ## 👥 Team and credits
 
-**DRGN Studio**, trained by CCW (Computer Coding Workshop) 2021:
+**DRGN Studios**, trained by CCW (Computer Coding Workshop) 2021:
 
 | Name | Role |
 |---|---|
