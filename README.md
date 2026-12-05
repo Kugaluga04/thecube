@@ -244,9 +244,9 @@ To change the trailer, edit **one place**: `data-video-id` on `<section id="game
 
 | Name | Role |
 |---|---|
-| Aaron Hazzard | Game Designer |
-| Mallet Marie | Web Designer |
-| **Romaine Carter** | Game Developer |
+| Aaron Hazzard | Game Art Designer - Team Leader |
+| Mallet Marie | Game Developer |
+| **Romaine Carter** | Web Developer |
 
 * Built with [Phaser 3](https://phaser.io), [Bootstrap 4](https://getbootstrap.com) and [Mobirise](https://mobirise.com).
 * Music: `homocide_toss.mp3`. *(Add the artist and licence here.)*
