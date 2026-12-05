@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- lay the page out at the phone's real width -->
     <link rel="shortcut icon" href="assets/testob/cube1.png" type="image/x-icon">
 
     <title>The CUBE</title>
@@ -16,27 +17,51 @@
     <link rel="preload" as="style" href="assets/mobirise/css/mbr-additional.css">
     <link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css" type="text/css">
 
-    <script src="//cdn.jsdelivr.net/npm/phaser@3.54.0/dist/phaser.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.54.0/dist/phaser.min.js"></script>
     <script src="assets/theme/js/section.js"></script>
     <style type="text/css">
         body {
             margin: 0;
         }
         
+        #gamebody {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        #gameContainer {
+            flex: 1 0 auto;                 /* grow to fill the free space, which pushes the footer to the bottom of the screen */
+            display: flex;
+            justify-content: center;        /* centre left to right */
+            justify-content: safe center;   /* same, but if the window is narrower than the game, keep its left edge on screen */
+            align-items: center;            /* centre top to bottom */
+            padding: 90px 10px 20px;           /* room for the fixed menu bar at the top, and a small gap above the footer */
+        }
+
         canvas {
-            padding: 1px;
-            margin: auto;
             display: block;
-            width: 1280px;
-            height: 720px;
-            position: absolute;
-            top: 0;
-            bottom: 0;
-            left: 0;
-            right: 0;
+            padding: 1px;
+            width: 100%;                    /* fill the box on small screens... */
+            max-width: 1280px;              /* ...but never bigger than the real game size */
+            height: auto;                   /* keep the 16:9 shape when it shrinks */
+            box-sizing: border-box;         /* the border counts inside the width, so it never sticks out */
             border: black;
             border-style: solid;
             border-width: 5px;
+        }
+
+        /* Note shown only on phones and tablets: the game needs a keyboard */
+        .mobile-note {
+            display: none;
+            text-align: center;
+            padding: 0 16px 20px;
+        }
+        
+        @media (max-width: 900px), (pointer: coarse) {
+            .mobile-note {
+                display: block;
+            }
         }
         
         @font-face {
@@ -80,11 +105,11 @@
         </nav>
     </section>
 
-    <br>
-    <br>
-    <br>
-    <br>
+    <!-- The game appears inside this box (see parent: 'gameContainer' in the config at the end of the script) -->
+    <div id="gameContainer"></div>
 
+    <!-- Only visible on phones and tablets (see .mobile-note in the <style>) -->
+    <p class="mobile-note">The CUBE is played with a keyboard. For the full experience, open it on a laptop or desktop.</p>
 
     <script type="text/javascript">
         var level = 'nothing';
@@ -2198,7 +2223,7 @@
                     fontFamily: 'Minecraft',
                     fill: '#fff'
                 });
-                this.webDevText = this.add.text(16, 196, 'Web Developer: Romaine Carter', {
+                this.webDevText = this.add.text(16, 196, 'Web Developer: Romaine Etienne', {
                     fontSize: '42px',
                     fontFamily: 'Minecraft',
                     fill: '#fff'
@@ -2978,6 +3003,7 @@
 
         var config = {
             type: Phaser.CANVAS,
+            parent: 'gameContainer',
             width: 1280,
             height: 720,
             //zoom: 1.3,
@@ -2995,42 +3021,6 @@
 
         var game = new Phaser.Game(config);
     </script>
-
-
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
 
     <section class="footer7 cid-suBGYnNpQ6" once="footers" id="footer7-7">
 

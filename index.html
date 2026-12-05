@@ -20,6 +20,7 @@
     <link rel="stylesheet" href="assets/theme/css/style.css">
     <link rel="preload" as="style" href="assets/mobirise/css/mbr-additional.css">
     <link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css" type="text/css">
+    <link rel="stylesheet" href="assets/theme/css/trailer.css">
 
     <script src="assets/theme/js/autoStart.js"></script>
     <script src="assets/theme/js/section.js"></script>
@@ -76,8 +77,10 @@
         </nav>
     </section>
 
-    <section id="gameplay" class="header17 cid-subQzvmJ21 mbr-fullscreen" data-bg-video="https://www.youtube.com/watch?v=7wFUAXvEJWo">
+    <section id="gameplay" class="header17 cid-subQzvmJ21 mbr-fullscreen" data-video-id="7wFUAXvEJWo">
 
+        <!-- Silent background video: trailer.js puts the YouTube player in here -->
+        <div class="mbr-background-video" id="heroVideo"></div>
 
         <div class="mbr-overlay" style="opacity: 0.4; background-color: rgb(255, 255, 255);">
         </div>
@@ -99,10 +102,11 @@
                     <h1 class="mbr-section-title mb-3 mbr-fonts-style display-1">
                         <strong>Welcome to The CUBE</strong></h1>
                     <p class="mbr-text mb-3 mbr-fonts-style display-5"></p>
-                    <div class="mbr-media mb-3 show-modal" data-modal=".modalWindow">
-                        <div class="icon-wrapper">
-                            <a onclick="showVideo()"></a><span class="mbr-iconfont mobi-mbri-play mobi-mbri" style="color: rgb(255, 255, 255); fill: rgb(255, 255, 255);"></span></a>
-                        </div>
+                    <!-- Round purple play button: opens the trailer pop-up with sound (see trailer.js) -->
+                    <div class="mbr-media mb-3">
+                        <button type="button" id="openTrailer" class="icon-wrapper" aria-label="Play the trailer with sound">
+                            <span class="mbr-iconfont mobi-mbri-play mobi-mbri" style="color: rgb(255, 255, 255); fill: rgb(255, 255, 255);"></span>
+                        </button>
                     </div>
                     <div class="play-icon-wrapper">
                         <img onclick="enableAutoPlay()" src="assets/media/imgs/icons8-play-26.png" />
@@ -117,13 +121,12 @@
             </div>
         </div>
         <div>
-            <div class="modalWindow" style="display: none;">
+            <!-- Pop-up -->
+            <div class="modalWindow" style="display: none;" aria-label="Trailer pop-up">
                 <div class="modalWindow-container">
                     <div class="modalWindow-video-container">
-                        <div class="modalWindow-video">
-                            <iframe width="100%" height="100%" frameborder="0" allowfullscreen="1" data-src="https://www.youtube.com/watch?v=7wFUAXvEJWo"></iframe>
-                        </div>
-                        <a class="close" role="button" data-dismiss="modal">
+                        <div class="modalWindow-video"></div>
+                        <a class="close" role="button" tabindex="0" data-dismiss="modal">
                             <span aria-hidden="true" class="mbr-iconfont mobi-mbri-close mobi-mbri closeModal"></span>
                             <span class="sr-only">Close</span>
                         </a>
@@ -324,10 +327,10 @@
                     <h3 class="mbr-section-title mbr-fonts-style align-center mb-0 display-2">
                         <strong>Support Us</strong>
                     </h3>
-                    <h4 class="mbr-section-subtitle mbr-fonts-style align-center mb-0 mt-2 display-7">If you would like to support us and want us to start a KickStarter then you can email us int he section below. You can also email us first and then visit the link below to assist wiith game development on github.</h4>
+                    <h4 class="mbr-section-subtitle mbr-fonts-style align-center mb-0 mt-2 display-7">If you would like to support us and want us to start a KickStarter then you can email us in the section below. You can also email us first and then visit the link below to assist wiith game development on github.</h4>
                 </div>
                 <div class="row justify-content-center mt-4">
-                    <p>GitHub: <a href="https://github.com/Totally-Random-Productions/the_cube">https://github.com/Totally-Random-Productions/the_cube</a></p>
+                    <p>GitHub: <a href="https://github.com/Kugaluga04/thecube">The Cube</a></p>
                 </div>
             </div>
 
@@ -428,10 +431,11 @@
                             </div>
                             <div class="content-wrap">
                                 <h5 class="mbr-section-title card-title mbr-fonts-style align-center m-0 display-5">
-                                    <strong>Romaine Carter</strong>
+                                    <strong>Romaine Etienne</strong>
                                 </h5>
                                 <h6 class="mbr-role mbr-fonts-style align-center mb-3 display-4">
-                                    <strong>Web Developer</strong>
+                                    <strong>Web Developer
+                                    <br>Trailer Editor</strong>
                                 </h6>
                                 <p class="card-text mbr-fonts-style align-center display-7">
                                     Romaine is hard working and dedicated individual who has fun programming.
@@ -458,12 +462,12 @@
                             <strong>Credits</strong>
                         </h3>
                         <p style="color: black;" class="mbr-section-subtitle mbr-fonts-style align-center mb-5 display-5">
-                            Music: <a class="link" href="https://soundcloud.com/practicenoidea/homicide" target="_blank">Homicide By noidea!</a><br>
-                            <a class="link" href="https://loyaltyfreakmusic.com/music" target="_blank">Monplaisir Soundtrack</a><br>
-                            <a class="link" href="https://mrjoshuamclean.com" target="_blank">Mountain Trials By Joshua McLean </a><br>
-                            <a class="link" href="https://kubbimusic.com" target="_blank">Up In My Jam By Kubbi</a><br>
-                            <a class="link" href="https://mixkit.co/free-sound-effects" target="_blank">Level Completion Sound Effect</a><br>
-                            <a class="link" href="https://mixkit.co/free-sound-effects" target="_blank">Level Fail Sound Effect</a>
+                            Music: <a style="color: orange;" class="link" href="https://soundcloud.com/practicenoidea/homicide" target="_blank">Homicide By noidea!</a><br>
+                            <a style="color: orange;" class="link" href="https://loyaltyfreakmusic.com/music" target="_blank">Monplaisir Soundtrack</a><br>
+                            <a style="color: orange;" class="link" href="https://mrjoshuamclean.com" target="_blank">Mountain Trials By Joshua McLean </a><br>
+                            <a style="color: orange;" class="link" href="https://kubbimusic.com" target="_blank">Up In My Jam By Kubbi</a><br>
+                            <a style="color: orange;" class="link" href="https://mixkit.co/free-sound-effects" target="_blank">Level Completion Sound Effect</a><br>
+                            <a style="color: orange;" class="link" href="https://mixkit.co/free-sound-effects" target="_blank">Level Fail Sound Effect</a>
                         </p>
                     </div>
                 </div>
@@ -506,10 +510,8 @@
     <script src="assets/dropdown/js/nav-dropdown.js"></script>
     <script src="assets/dropdown/js/navbar-dropdown.js"></script>
     <script src="assets/touchswipe/jquery.touch-swipe.min.js"></script>
-    <script src="assets/playervimeo/vimeo_player.js"></script>
-    <script src="assets/ytplayer/jquery.mb.ytplayer.min.js"></script>
-    <script src="assets/vimeoplayer/jquery.mb.vimeo_player.js"></script>
     <script src="assets/theme/js/script.js"></script>
+    <script src="assets/theme/js/trailer.js"></script>
 
 
 </body>

@@ -1,0 +1,49 @@
+/* The welcome section clips the video so it never spills outside */
+#gameplay {
+    overflow: hidden;
+}
+
+/* Box behind the title that holds the silent background video.
+   (section .mbr-background-video already fills the whole section in style.css) */
+#gameplay .mbr-background-video {
+    overflow: hidden;
+    pointer-events: none;            /* clicks go to the buttons, not to the video */
+    background-size: cover;          /* thumbnail picture shown before or instead of the video */
+    background-position: center;
+    z-index: 0;
+}
+
+/* Make the 16:9 video fill the box like a "cover" image: always at least as wide and as tall as the screen */
+#gameplay .mbr-background-video iframe {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100vw;
+    height: 56.25vw;                 /* 9 / 16 of the width */
+    min-width: 177.78vh;             /* 16 / 9 of the height */
+    min-height: 100vh;
+    transform: translate(-50%, -50%);
+    border: 0;
+}
+
+/* The purple play button is now a real <button>: remove the default button look */
+#gameplay button.icon-wrapper {
+    border: 0;
+    padding: 0;
+    -webkit-appearance: none;
+    appearance: none;
+}
+#gameplay button.icon-wrapper:hover {
+    transform: scale(1.08);          /* small grow effect so it feels clickable */
+}
+#gameplay button.icon-wrapper:focus-visible {
+    outline: 3px solid #ffffff;      /* visible outline for keyboard users */
+    outline-offset: 4px;
+}
+
+/* The big video inside the pop-up fills its box */
+#gameplay .modalWindow-video iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
