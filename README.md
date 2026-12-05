@@ -120,28 +120,28 @@ Each scene has three parts, which is how Phaser works:
 
   | Main menu | Level 1 |
   |:---:|:---:|
-  | ![Menu](docs/screenshots/menu.png) | ![Level 1](docs/screenshots/level1.png) |
+  | ![Menu](docs/assets/screenshots/menu.png) | ![Level 1](docs/assets/screenshots/level1.png) |
 -->
 
 | Home Page | Trailer Pop-up |
 |:---:|:---:|
-| ![Home](screenshots/thecube_img_1.jpg) | ![Trailer](screenshots/thecube_img_2.jpg) |
+| ![Home](assets/screenshots/thecube_img_1.jpg) | ![Trailer](assets/screenshots/thecube_img_2.jpg) |
 
 | Learn More Tab | Contacts Tab |
 |:---:|:---:|
-| ![Learn More](screenshots/thecube_img_3.jpg) | ![Contacts](screenshots/thecube_img_4.jpg) |
+| ![Learn More](assets/screenshots/thecube_img_3.jpg) | ![Contacts](assets/screenshots/thecube_img_4.jpg) |
 
 | About Us Tab | Game Page |
 |:---:|:---:|
-| ![About Us](screenshots/thecube_img_5.jpg) | ![The Cube](screenshots/thecube_img_6.jpg) |
+| ![About Us](assets/screenshots/thecube_img_5.jpg) | ![The Cube](assets/screenshots/thecube_img_6.jpg) |
 
 | Death Screen | You Died Screen |
 |:---:|:---:|
-| ![Death](screenshots/thecube_img_7.jpg) | ![You Died](screenshots/thecube_img_8.jpg) |
+| ![Death](assets/screenshots/thecube_img_7.jpg) | ![You Died](assets/screenshots/thecube_img_8.jpg) |
 
 | Spikes | Turret |
 |:---:|:---:|
-| ![Spikes](screenshots/game2spikes.png) | ![Turret](screenshots/game3turrent.png) |
+| ![Spikes](assets/screenshots/game2spikes.png) | ![Turret](assets/screenshots/game3turrent.png) |
 
 ---
 
